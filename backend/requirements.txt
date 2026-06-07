@@ -1,0 +1,31 @@
+# ===========================================
+# ReRoute Backend — Python Dependencies
+# (Trimmed for the standalone Returns module)
+# ===========================================
+
+# --- Web framework ---
+fastapi==0.110.1
+uvicorn==0.25.0
+starlette==0.37.2
+python-multipart==0.0.22
+
+# --- Data validation ---
+pydantic==2.12.5
+pydantic_core==2.41.5
+email-validator==2.3.0
+
+# --- HTTP client (Supabase REST) ---
+httpx==0.28.1
+httpcore==1.0.9
+
+# --- Auth / JWT ---
+PyJWT==2.11.0
+
+# --- Security / sanitization ---
+bleach==6.3.0
+
+# --- Config ---
+python-dotenv==1.2.1
+
+# --- Rate limiting helpers (optional, used by middleware) ---
+limits==5.8.0
